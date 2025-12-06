@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-1.7.1.min.js"></script>
+    <style>
+
+#hoverbox{
+
+background-color: royalblue;
+ width: 150px;
+    height: 150px;
+    margin-top: 20px;
+}   
+
+#name{
+
+padding: 5px;
+    font-size: 16px;
+
+}
+#msg{
+
+    margin-top: 10px;
+    font-weight: 16px;
+    
+}
+
+    </style>
+</head>
+<body>
+    <h2>hover and focus example</h2>
+    <input type="text" id="name" placeholder="enter your name">
+    <div id="msg"></div>
+     <div id="hoverbox"></div>
+    <script>
+        $("#name").focus(function(){
+            $("#msg").text("you are focused");
+        });
+        $("#name").blur(function(){
+            $("#msg").text("you are not focused");
+        });
+        $("#hoverbox").hover(
+            function(){
+                $(this).css("background-color","green");
+            },
+            function(){
+                $(this).css("background-color","royalblue");
+            }
+        );
+    </script>
+</body>
+</html>
